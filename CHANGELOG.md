@@ -1,0 +1,1 @@
+# aplicatie de management a unei patiserii
