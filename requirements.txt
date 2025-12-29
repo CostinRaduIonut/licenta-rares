@@ -1,0 +1,30 @@
+# sa pot lucra cu TypeORM
+npm install --save @nestjs/typeorm typeorm pg @nestjs/config
+
+# modul produse
+nest g module products
+nest g service products
+nest g controller products
+
+# modul user
+nest g module users
+nest g service users
+nest g controller users
+
+# sa pornesc serverul 
+npm run start:dev
+
+
+npm install --save-dev @types/multer @types/express
+
+#pachete pt auth
+npm install @nestjs/typeorm typeorm pg bcrypt jsonwebtoken @nestjs/jwt @nestjs/config class-validator class-transformer
+
+npm install passport-jwt passport @nestjs/passport
+
+#pt mail
+npm install nodemailer
+Accesezi linkul de mai jos si copiezi parola generata in loc de ce am eu acm
+https://myaccount.google.com/apppasswords?
+
+
