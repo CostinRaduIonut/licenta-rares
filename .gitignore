@@ -11,6 +11,7 @@
 # next.js
 /.next/
 /out/
+.next/
 
 # production
 /build
@@ -26,7 +27,7 @@ yarn-error.log*
 
 # local env files
 .env*.local
-
+.env
 # vercel
 .vercel
 
@@ -37,3 +38,6 @@ next-env.d.ts
 package-lock.json
 pnpm-lock.yaml
 yarn.lock
+node_modules
+node_modules
+node_modules
